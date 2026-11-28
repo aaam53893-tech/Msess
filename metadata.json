@@ -1,0 +1,6 @@
+{
+  "name": "OmniOS",
+  "description": "Universal file-based desktop and phone launcher with deep file scanning, multi-OS skins, and intuitive computer-style quick controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

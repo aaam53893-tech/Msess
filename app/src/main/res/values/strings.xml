@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">OmniOS</string>
+    <string name="boot_hub_title">Загрузчик систем и файлов</string>
+    <string name="boot_hub_subtitle">Выберите любой файл или образ ПК / телефона, просканируйте и запустите полноценный лаунчер</string>
+    <string name="pick_any_file">Выбрать файл с телефона</string>
+    <string name="activate_and_scan">Активировать и запустить</string>
+    <string name="mode_computer">Компьютер (ПК)</string>
+    <string name="mode_phone">Телефон</string>
+    <string name="scanning_title">Сканирование и загрузка системы</string>
+    <string name="btn_back_pc">Назад</string>
+    <string name="btn_home_pc">Стол</string>
+    <string name="btn_windows_pc">Окна</string>
+    <string name="btn_search_pc">Поиск</string>
+    <string name="btn_clipboard_pc">Буфер</string>
+    <string name="btn_snapshot_pc">Снимок</string>
+    <string name="btn_settings_pc">Настройки</string>
+    <string name="start_menu">Пуск</string>
+</resources>
